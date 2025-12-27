@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Appointment Booking</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>Smart Appointment Booking System</h1>
+  </header>
+
+  <main>
+
+    <!-- USER BOOKING SECTION -->
+    <section class="card">
+      <h2>Book an Appointment</h2>
+
+      <label>Select Date</label>
+      <input type="date" id="dateInput">
+
+      <label>Available Slots</label>
+      <select id="slotSelect">
+        <option>Select a date first</option>
+      </select>
+
+      <label>Your Name</label>
+      <input type="text" id="nameInput" placeholder="Enter your name">
+
+      <button id="bookBtn">Book Appointment</button>
+
+      <p id="message"></p>
+    </section>
+
+    <!-- ADMIN SECTION (placeholder for now) -->
+    <section class="card">
+      <h2>Admin Login (Coming Soon)</h2>
+      <p>Admin will manage slots & bookings here.</p>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
